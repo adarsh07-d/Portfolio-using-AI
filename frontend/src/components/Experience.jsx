@@ -1,5 +1,5 @@
 import React from "react";
-import { Briefcase, Calendar, MapPin, Zap } from "lucide-react";
+import { Briefcase, Calendar, MapPin, Zap, Users } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
 import { Badge } from "./ui/badge";
 import { experience } from "../mock";
